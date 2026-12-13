@@ -34,15 +34,6 @@ include("lib/thread.bzg");
 var threadMgr = thread();
 ```
 
-Windows and Linux native binaries are built with:
-
-```bash
-# Windows
-gcc -shared -O2 -o thread.dll bsl_thread.c
-
-# Linux
-gcc -shared -fPIC -O2 -o thread.so bsl_thread.c -lpthread
-```
 
 ## Getting Started
 
